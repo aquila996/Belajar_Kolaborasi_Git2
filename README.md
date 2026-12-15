@@ -1,3 +1,2 @@
 # Belajar_Kolaboarasi_Git
-
-1. Setup
+Aquila Naan Muhammad - Kota Temanggung
